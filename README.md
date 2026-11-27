@@ -1,114 +1,33 @@
 <h1 align="center">
-  Hi, I'm Andersson Espinoza 👋
+  <img src="assets/profile-banner.svg" width="900" alt="Andersson Espinoza">
 </h1>
 
-<h3 align="center">
-  Software Engineering Student | Backend Developer (Java) | Linux & Systems Enthusiast
-</h3>
+<p align="center"><strong>Desarrollo backend · Java y Spring Boot · Seguridad de aplicaciones</strong></p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=650&lines=Backend+Developer+in+Progress;Java+%7C+Spring+Boot+%7C+SQL;Linux+User+%26+Systems+Oriented;Future+Cybersecurity+Specialist" />
-  </a>
+  <a href="https://anderssonespinoza.github.io/">Portafolio</a>
+  · <a href="https://anderssonespinoza.github.io/en.html">Portfolio in English</a>
+  · <a href="mailto:anderssonjunior.2910@gmail.com">Correo</a>
 </p>
 
----
+Soy estudiante de Ingeniería de Software. Desarrollo APIs REST con Java, Spring Boot y SQL, y uso Linux como entorno de trabajo. Me interesa la seguridad de aplicaciones, desde la validación de entradas hasta la revisión de código y dependencias.
 
-## 👨‍💻 About Me
+## Proyectos destacados
 
-<img align="right" width="240" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true"/>
+### [API de reservas](https://github.com/AnderssonEspinoza/springboot-api-reservas)
 
-- 🎓 Software Engineering student with a focus on **backend development**
-- ☕ Main stack: **Java, SQL, Spring Boot**
-- 🧠 Strong interest in **systems, operating systems, and cybersecurity**
-- 🐧 Daily Linux user (Linux Mint / Debian-based)
-- 🧩 Interested in understanding **how systems work under the hood**, not just making them run
-- 🚀 Long-term goal: **Backend Engineer specialized in cybersecurity**
+API REST para gestionar reservas de una cafetería. Separa la lógica de negocio del acceso a datos, valida las solicitudes y documenta los endpoints con OpenAPI.
 
+`Java` · `Spring Boot` · `Spring Data JPA` · `MySQL`
 
-No magia. Código, sistemas y criterio.
+### [CodeWard AI](https://github.com/AnderssonEspinoza/codeward-ia) · [Demo](https://codeward-ia.vercel.app/)
 
----
+MVP de auditoría de código que procesa análisis en segundo plano y distingue los hallazgos según el tipo de evidencia. Exporta informes en SARIF, JSON y Markdown.
 
-## 🌐 Connect with Me
+`Node.js` · `BullMQ` · `Redis` · `PostgreSQL`
 
-<p align="center">
-  <a href="mailto:anderssonjunior.2910@gmail.com">
-    <img src="https://img.icons8.com/bubbles/50/000000/gmail.png"/>
-  </a>
-  <a href="https://github.com/AnderssonEspinoza">
-    <img src="https://img.icons8.com/bubbles/50/000000/github.png"/>
-  </a>
-  <a href="https://instagram.com/anderssonespinoza">
-    <img src="https://img.icons8.com/bubbles/50/000000/instagram.png"/>
-  </a>
-</p>
+### [Sistema de telefonía](https://github.com/AnderssonEspinoza/sistema-red-telefonia)
 
----
+Entorno local de call center que integra Asterisk con servicios de marcación, eventos en tiempo real y análisis de transcripciones. El entorno se levanta con Docker Compose.
 
-## 🛠️ Tech Stack
-
-### Backend & Languages
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="35"/>
-</p>
-
-### Databases
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
-  <img width="12"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40"/>
-</p>
-
-
-### Frontend 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30"/>
-  <img width="10"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30"/>
-  <img width="10"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30"/>
-	<img width="10"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" height="30"/>
-</p>
-
-### Tools & Environment
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="35"/>
-  <img width="10"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35"/>
-  <img width="10"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="35"/>
-  <img width="10"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="35"/>
-  <img width="10"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" height="35"/>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AnderssonEspinoza&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AnderssonEspinoza&show_icons=true&theme=tokyonight" height="190"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnderssonEspinoza&layout=compact&theme=tokyonight" height="190"/>
-</p>
-
----
-
-
-</br></br>
-	
-## 🐍 A Snake Eating my Contributions Graph
-	
-<p align = "center">
-	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
-</p>
+`Python` · `FastAPI` · `Asterisk` · `Docker Compose`

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#141a26"/>
+      <stop offset="1" stop-color="#101e2c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a7c3df" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="898" height="212" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="214" fill="url(#background)"/>
+    <path d="M635 0H900V214H570Z" fill="url(#grid)"/>
+    <path d="M636 0 571 214" stroke="#8fa9c2" stroke-opacity=".2"/>
+    <g fill="none" stroke="#66849a" stroke-width="1.5">
+      <path d="M641 151H688V69H773V117H855"/>
+      <path d="M688 151H751V170H820V117"/>
+      <path d="M773 69H820V39H855"/>
+      <rect x="738" y="94" width="70" height="52" rx="8" fill="#162738" stroke="#89daca"/>
+      <path d="m758 112-8 8 8 8m29-16 8 8-8 8m-11-18-6 20" stroke="#89daca" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g fill="#89daca">
+      <circle cx="641" cy="151" r="3"/>
+      <circle cx="688" cy="69" r="4"/>
+      <circle cx="820" cy="170" r="3"/>
+      <circle cx="855" cy="39" r="3"/>
+      <circle cx="855" cy="117" r="4"/>
+    </g>
+    <path d="M53 60H87" stroke="#89daca" stroke-width="3" stroke-linecap="round"/>
+    <text x="49" y="119" fill="#f3f7fb" font-family="system-ui, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Andersson Espinoza</text>
+    <text x="53" y="160" fill="#9fc4cc" font-family="monospace" font-size="21" letter-spacing="2">INGENIERÍA DE SOFTWARE</text>
+  </g>
+  <rect x="1" y="1" width="898" height="212" rx="16" fill="none" stroke="#405264"/>
+</svg>
